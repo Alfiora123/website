@@ -1,0 +1,350 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="maniac.png" width="500" height="400">
+    <style>
+  body {
+    background-image: url('https://i.pinimg.com/736x/f8/a6/62/f8a662ddc5e87caa8efcdf4ad2d8d649.jpg'); /* path to your image */
+    background-size: cover;      /* make image cover the screen */
+    background-repeat: no-repeat;/* prevent tiling */
+    background-attachment: fixed;/* make it stay in place when scrolling */
+    margin: 0;
+  }
+</style>
+
+
+<title>My Biodata</title>
+</head>
+<body>
+<center>
+<table border="0" width="100%" cellspacing="25">
+<tbody>
+
+<tr height="240">
+<td colspan="2" style="background-image:
+url('https://i.pinimg.com/1200x/bd/09/bf/bd09bfb051120b29ec76008f158c565f.jpg');">
+<center> 
+    <h1> <p style="color: white;">WELCOME TO ALFIORA'S PROFILE!</h1>
+</center>
+</td>
+</tr>
+<!-- LOGO SMPIT AL HARAKI -->
+<tr height="80px">
+<td colspan="2">
+<center>
+<img
+src="https://smp.alharaki.sch.id/wp-content/uploads/2022/06/metatag-img.png" style="height: 160px;"
+alt="SMPIT Al Haraki Logo">
+</center>
+</td>
+
+</tr>
+<!-- BIODATA + SPOTIFY + PHOTO -->
+<tr height="250px" align="center">
+  <td style="text-align: center;">
+    <style>
+      /* Flex container for three items side by side */
+      .content-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 30px;
+        margin-top: 20px;
+      }
+
+      /* Biodata box */
+      .shape-behind-text {
+        width: 300px;
+        background-color: #B5C7EB;
+        border-radius: 15px;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        font-family: Times New Roman,sans-serif;
+      }
+
+      .shape-behind-text p {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      /* Spotify wrapper (vertical stacking) */
+      .spotify-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+      }
+
+      /* Spotify boxes */
+      .spotify-box,
+      .spotify-box-2 {
+        width: 300px;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      }
+
+      /* Photo box */
+      .photo-box img {
+        width: 300px;
+        border-radius: 15px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        object-fit: cover;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+      }
+
+      .photo-box img:hover {
+        transform: scale(1.03);
+      }
+    </style>
+
+    <div class="content-wrapper">
+      <!-- Biodata Box -->
+      <div class="shape-behind-text">
+        <p>𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼</p>
+        <h3><p style="color: #002F72;">MY PROFILE :</p></h3>
+        <p>Nama&nbsp;: Alfiora Dashalina Kalyani Sadono</p>
+        <p>Lahir&nbsp;: Jakarta, 13 Maret 2011</p>
+        <p>Telepon&nbsp;: 0811-8994-249</p>
+        <p>Alamat&nbsp;: Pesona Alam Residence, B5</p>
+        <p>Email&nbsp;: alfiora.sadono@alharaki.sch.id</p>
+        <p>Hobi&nbsp;: Membaca, menulis, memanah</p>
+        <p>Cita-cita&nbsp;: Psikolog dan penulis</p>
+        <space></space>
+        <space></space>
+        <space></space>
+        <p>𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼</p>
+      </div>
+
+      <!-- Spotify Embed Wrapper -->
+      <div class="spotify-wrapper">
+        <div class="spotify-box">
+          <iframe style="border-radius:12px"
+            src="https://open.spotify.com/embed/track/3be9ACTxtcL6Zm4vJRUiPG?utm_source=generator"
+            width="300" height="152" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+          </iframe>
+        </div>
+
+        <div class="spotify-box-2">
+          <iframe style="border-radius:12px"
+            src="https://open.spotify.com/embed/track/1fzAuUVbzlhZ1lJAx9PtY6?utm_source=generator"
+            width="300" height="152" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Photo (clickable link to Instagram) -->
+      <div class="photo-box">
+        <a href="https://www.instagram.com/alfiora.s?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+          <img src="alfiora.s.jpg" alt="My Photo">
+        </a>
+      </div>
+    </div>
+  </td>
+</tr>
+
+
+<!-- ABOUT ME -->
+    <style>
+  .img-container {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+  }
+
+  .img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
+  .img-container:hover img {
+    transform: scale(1.1);
+  }
+
+  .overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 8px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    font-size: 16px;
+  }
+
+  .img-container:hover .overlay-text {
+    opacity: 1;
+  }
+</style>
+
+<tr>
+  <td colspan="2" align="center">
+    <table border="0" cellspacing="20">
+      <tr>
+        <td align="center">
+          <div class="img-container">
+            <img src="akane.jpeg" alt="Tiger">
+            <div class="overlay-text">あかね葵</div>
+          </div>
+        </td>
+        <td align="center">
+          <div class="img-container">
+            <img src="mitsuba.jpeg" alt="Lily">
+            <div class="overlay-text">ミツバソウスケ</div>
+          </div>
+        </td>
+        <td align="center">
+          <div class="img-container">
+            <img src="sumire.jpeg" alt="Buldak Carbonara">
+            <div class="overlay-text">すみれ</div>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<tr>
+<td colspan="2">
+<center>
+    <img src="flower.png" iframe width="400" height="200">
+
+<h1><p style="color: #557C99;">KENALAN DULU YUK!</h1>
+</center>
+
+<tr>
+  <td style="text-align: center;">
+    <style>
+      /* Container to hold paragraph box + YouTube embed */
+      .intro-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 30px;
+        margin-top: 20px;
+      }
+
+      /* Paragraph box */
+      .shape-behind-text {
+        width: 600px;
+        background-color: lightblue;
+        border-radius: 15px;
+        padding: 15px;
+        font-family: Arial, sans-serif;
+        text-align: justify;
+      }
+
+      /* YouTube embed styling */
+      .youtube-box iframe {
+        width: 300px;
+        height: 169px; /* 16:9 ratio */
+        border-radius: 15px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      }
+    </style>
+
+    <div class="intro-wrapper">
+      <!-- Textbox -->
+      <div class="shape-behind-text">
+        <p>
+          Hai! Makasih udah mampir :) Kenalin, namaku Alfiora Dashalina Kalyani Sadono, atau lebih akrab disapa Fiora. Aku lahir di Jakarta pada tanggal 13 Maret 2011, dan sekarang sedang duduk di bangku kelas 9 An Nasr SMPIT Al Haraki. Aku memiliki beragam hobi, mulai dari membaca novel, menulis cerita, memanah, hingga bermain piano. Oh iya, di masa depan nanti, aku bercita-cita menjadi seorang psikolog! Hal ini karena ketertarikanku pada isi pikiran manusia. Aku ingin meneliti alasan dibalik segala perbuatan dan tingkah laku kita. Selain itu, aku juga ingin menjadi seorang penulis novel. Kalau yang ini berkaitan dengan minatku pada sastra, baik dalam bahasa Inggris maupun Indonesia. Okei, segitu dulu perkenalannya! Salam kenal semuaa
+        </p>
+      </div>
+
+<!-- YouTube Embed -->
+<div class="youtube-box">
+  <iframe
+    src="https://www.youtube.com/embed/cm5aAFaoJLk"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+        <tr>
+  <td colspan="2" align="center">
+    <div style="display: flex; justify-content: center; gap: 30px; background-color: #B5C7EB; padding: 20px; border-radius: 15px; color: white;">
+      
+      <!-- Left Column: Contact Form -->
+      <div>
+        <h1 class="sub-title">Let's chat!</h1>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required style="padding:10px; width:250px;"><br><br>
+          <input type="email" id="email" placeholder="Your Email" required style="padding:10px; width:250px;"><br><br>
+          <textarea id="message" placeholder="Your Message" required style="padding:10px; width:250px; height:100px;"></textarea><br><br>
+          <button type="submit" style="padding:10px 20px;">Send!</button>
+        </form>
+      </div>
+
+      <!-- Right Column: Message Display -->
+      <div>
+        <h1>Latest Message</h1>
+        <div id="messageDisplay" style="background-color: white; color: #305CDE; padding: 10px; border-radius: 10px; width: 250px; min-height: 100px;">
+          No message yet.
+        </div>
+      </div>
+    </div>
+  </td>
+</tr>
+
+<script>
+  const form = document.getElementById("contactForm");
+  const messageDisplay = document.getElementById("messageDisplay");
+
+  // Load saved message on page load
+  window.onload = () => {
+    const savedMessage = localStorage.getItem("latestMessage");
+    if (savedMessage) {
+      messageDisplay.innerText = savedMessage;
+    }
+  };
+
+  // Save message on submit
+  form.addEventListener("submit", function(event) {
+    event.preventDefault(); // prevent page reload
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (message) {
+      const fullMessage = `From: ${name} (${email})\n\n${message}`;
+      localStorage.setItem("latestMessage", fullMessage);
+      messageDisplay.innerText = fullMessage;
+      form.reset();
+    }
+  });
+</script>
+
+
+    </div>
+  </td>
+</tr>
+
+
+
+</center>
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+
+<!-- FOOTER -->
+<footer style="background-color: #B5C7EB; padding: 10px;">
+<center>&copy; 2025 Alfiora Sadono (Inspired by Faiqah & Sasa)</center>
+</footer>
+</body>
+</html>
